@@ -1,0 +1,6 @@
+{
+  "name": "FolioTex",
+  "description": "Upload PDF or Word documents to convert them into editable LaTeX and Markdown templates with preserved images, live compiled PDF preview, and interactive tags and bookmarks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
